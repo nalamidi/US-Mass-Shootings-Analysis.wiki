@@ -1,3 +1,7 @@
+Purpose:
+
+To explore the US Mass Shootings Data from Kaggle to answer below questions:
+
 • How many people got killed and injured per year?
 
 • Visualize mass shootings on the U.S map
